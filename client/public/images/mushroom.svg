@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mushroom -->
+  <ellipse cx="40" cy="45" rx="25" ry="15" fill="#8B4513"/>
+  <ellipse cx="40" cy="40" rx="20" ry="12" fill="#A0522D"/>
+  <rect x="35" y="45" width="10" height="20" fill="#F5DEB3"/>
+</svg>

@@ -1,0 +1,463 @@
+/* Perfect Responsive Styles for Pizza App - All Devices */
+
+/* Global responsive foundation */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+/* Responsive typography and spacing */
+@media (max-width: 599px) {
+  html {
+    font-size: 14px;
+  }
+  
+  /* Enhanced touch targets for mobile */
+  button, 
+  .MuiButton-root,
+  .MuiIconButton-root {
+    min-height: 48px !important;
+    min-width: 48px !important;
+    touch-action: manipulation;
+  }
+  
+  /* Optimized container spacing */
+  .MuiContainer-root {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    max-width: 100% !important;
+  }
+  
+  /* Form input optimizations */
+  .MuiTextField-root input,
+  .MuiTextField-root textarea,
+  .MuiSelect-select {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+    padding: 14px 12px !important;
+  }
+  
+  /* Card responsive improvements */
+  .MuiCard-root {
+    margin-bottom: 12px !important;
+    border-radius: 8px !important;
+  }
+  
+  .MuiCardContent-root {
+    padding: 16px !important;
+  }
+  
+  /* Stepper mobile optimization */
+  .MuiStepper-root {
+    padding: 12px 8px !important;
+  }
+  
+  .MuiStepLabel-label {
+    font-size: 0.75rem !important;
+  }
+  
+  /* Chip responsive design */
+  .MuiChip-root {
+    margin: 2px !important;
+    font-size: 0.75rem !important;
+    height: 28px !important;
+  }
+  
+  /* Dialog full-screen on mobile */
+  .MuiDialog-paper {
+    margin: 8px !important;
+    width: calc(100% - 16px) !important;
+    max-height: calc(100% - 16px) !important;
+    border-radius: 12px !important;
+  }
+  
+  /* Drawer full-width on mobile */
+  .MuiDrawer-paper {
+    width: 100vw !important;
+    border-radius: 0 !important;
+  }
+  
+  /* Table responsive */
+  .MuiTable-root {
+    font-size: 0.75rem !important;
+  }
+  
+  .MuiTableCell-root {
+    padding: 8px 4px !important;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 601px) and (max-width: 960px) {
+  .MuiContainer-root {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 961px) {
+  .MuiContainer-root {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+}
+
+/* Improve scrolling on mobile */
+@media (max-width: 600px) {
+  body {
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Prevent horizontal scroll */
+  .MuiGrid-container {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  
+  /* Better modal/dialog positioning */
+  .MuiDialog-paper {
+    margin: 8px !important;
+    max-height: calc(100vh - 16px) !important;
+  }
+  
+  /* Improve drawer performance */
+  .MuiDrawer-paper {
+    will-change: transform;
+  }
+}
+
+/* Landscape phone optimizations */
+@media (max-width: 960px) and (orientation: landscape) {
+  .hero-section {
+    min-height: 300px !important;
+  }
+  
+  .MuiAppBar-root + * {
+    padding-top: 8px !important;
+  }
+}
+
+/* High DPI display optimizations */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Focus improvements for accessibility */
+.MuiButton-root:focus,
+.MuiIconButton-root:focus,
+.MuiTextField-root input:focus {
+  outline: 2px solid #ff6b35 !important;
+  outline-offset: 2px !important;
+}
+
+/* Loading states */
+.loading-skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Smooth transitions */
+.MuiCard-root,
+.MuiButton-root,
+.MuiChip-root {
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* Better hover states on non-touch devices */
+@media (hover: hover) {
+  .MuiCard-root:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+  }
+  
+  .MuiButton-root:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* Print styles */
+@media print {
+  .MuiAppBar-root,
+  .MuiDrawer-root,
+  .MuiButton-root {
+    display: none !important;
+  }
+  
+  .MuiContainer-root {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .loading-skeleton {
+    background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+    background-size: 200% 100%;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom scrollbar for webkit browsers */
+@media (min-width: 961px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+}
+
+/* Safe area support for devices with notches */
+@supports (padding: max(0px)) {
+  .MuiAppBar-root {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+  
+  .MuiContainer-root {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+}
+
+/* EXTRA THICK NAVBAR FOR ALL SMALL DEVICES */
+@media (max-width: 768px) {
+  /* Make navbar SUPER THICK on all small devices */
+  .MuiAppBar-root {
+    min-height: 88px !important;
+    height: 88px !important;
+  }
+  
+  .MuiAppBar-root .MuiToolbar-root {
+    min-height: 88px !important;
+    height: 88px !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    gap: 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  
+  /* Larger logo and text for thick navbar */
+  .MuiAppBar-root .MuiAvatar-root {
+    width: 44px !important;
+    height: 44px !important;
+    margin-right: 16px !important;
+  }
+  
+  .MuiAppBar-root .MuiTypography-root {
+    font-size: 1.2rem !important;
+    font-weight: 800 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    line-height: 1.2 !important;
+  }
+  
+  /* Bigger touch targets for thick navbar */
+  .MuiAppBar-root .MuiIconButton-root {
+    min-width: 56px !important;
+    min-height: 56px !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+  }
+  
+  /* Enhanced badge for thick navbar */
+  .MuiBadge-badge {
+    font-size: 0.8rem !important;
+    min-width: 20px !important;
+    height: 20px !important;
+    border: 2px solid white !important;
+    font-weight: 600 !important;
+  }
+}
+
+/* Improve performance on mobile */
+@media (max-width: 600px) {
+  .MuiCard-root,
+  .MuiPaper-root {
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  
+  /* Enhanced navbar touch targets */
+  .MuiAppBar-root .MuiIconButton-root {
+    min-width: 48px !important;
+    min-height: 48px !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+  }
+  
+  .MuiAppBar-root .MuiButton-root {
+    min-height: 48px !important;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+  }
+  
+  /* Perfect navbar spacing on mobile - MUCH THICKER */
+  .MuiAppBar-root .MuiToolbar-root {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    min-height: 80px !important;
+    height: 80px !important;
+    gap: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+  }
+  
+  /* Logo and title optimization */
+  .MuiAppBar-root .MuiAvatar-root {
+    width: 36px !important;
+    height: 36px !important;
+    margin-right: 12px !important;
+  }
+  
+  .MuiAppBar-root .MuiTypography-root {
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    line-height: 1.2 !important;
+  }
+  
+  /* Enhanced header thickness and alignment - EXTRA THICK */
+  .MuiAppBar-root {
+    min-height: 80px !important;
+    height: 80px !important;
+  }
+  
+  .MuiAppBar-root .MuiToolbar-root {
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  
+  /* Better mobile menu button */
+  .MuiAppBar-root .MuiIconButton-root {
+    border-radius: 8px !important;
+    margin-right: 8px !important;
+  }
+  
+  /* Improved cart icon positioning */
+  .MuiAppBar-root .MuiBadge-root {
+    margin-left: auto !important;
+  }
+  
+  /* Drawer improvements */
+  .MuiDrawer-paper {
+    border-radius: 0 !important;
+  }
+  
+  .MuiDrawer-paper .MuiListItemButton-root {
+    min-height: 56px !important;
+    padding: 16px 24px !important;
+  }
+  
+  /* Better badge visibility */
+  .MuiBadge-badge {
+    font-size: 0.75rem !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    border: 2px solid white !important;
+  }
+}
+
+/* iOS specific improvements */
+@supports (-webkit-touch-callout: none) {
+  /* iOS Safari specific styles */
+  .MuiAppBar-root {
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+  }
+  
+  .MuiDrawer-paper {
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Prevent iOS zoom on input focus */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Android specific improvements */
+@media screen and (-webkit-min-device-pixel-ratio: 0) and (min-resolution: .001dpcm) {
+  /* Android Chrome specific styles */
+  .MuiAppBar-root {
+    position: sticky !important;
+    top: 0 !important;
+  }
+  
+  .MuiDrawer-paper {
+    overscroll-behavior: contain;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .MuiAppBar-root {
+    border-bottom: 2px solid currentColor !important;
+  }
+  
+  .MuiDrawer-paper .MuiListItemButton-root {
+    border: 1px solid transparent !important;
+  }
+  
+  .MuiDrawer-paper .MuiListItemButton-root:focus {
+    border-color: currentColor !important;
+  }
+}

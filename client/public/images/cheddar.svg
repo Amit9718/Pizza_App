@@ -1,0 +1,9 @@
+<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cheddar cheese -->
+  <circle cx="75" cy="75" r="60" fill="#FFD700"/>
+  <circle cx="60" cy="60" r="8" fill="#FFA500"/>
+  <circle cx="90" cy="70" r="6" fill="#FFA500"/>
+  <circle cx="70" cy="90" r="7" fill="#FFA500"/>
+  <circle cx="85" cy="85" r="5" fill="#FFA500"/>
+  <text x="75" y="80" text-anchor="middle" font-family="Arial" font-size="10" fill="#8B4513">Cheddar</text>
+</svg>

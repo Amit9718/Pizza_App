@@ -1,0 +1,16 @@
+@echo off
+echo Starting Pizza App (Single Port Mode)...
+echo.
+echo Building Frontend...
+cd client
+call npm run build
+cd ..
+echo.
+echo Starting Server (Frontend + Backend on Port 5000)...
+start "Pizza App Server" cmd /k "npm start"
+echo.
+echo Application starting...
+echo Frontend + Backend: http://localhost:5000
+echo.
+echo Press any key to exit...
+pause

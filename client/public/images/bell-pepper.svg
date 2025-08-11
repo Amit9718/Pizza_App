@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bell pepper -->
+  <ellipse cx="40" cy="45" rx="15" ry="25" fill="#32CD32"/>
+  <ellipse cx="40" cy="40" rx="12" ry="20" fill="#228B22"/>
+  <rect x="37" y="20" width="6" height="8" fill="#228B22"/>
+</svg>

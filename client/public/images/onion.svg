@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Onion -->
+  <ellipse cx="40" cy="40" rx="20" ry="15" fill="#F5F5DC"/>
+  <ellipse cx="40" cy="40" rx="15" ry="10" fill="#FFFACD"/>
+  <ellipse cx="40" cy="40" rx="10" ry="7" fill="#F5F5DC"/>
+</svg>

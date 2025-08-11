@@ -1,0 +1,8 @@
+<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- White sauce -->
+  <circle cx="75" cy="75" r="60" fill="#F5F5DC"/>
+  <circle cx="60" cy="60" r="6" fill="#FFFACD"/>
+  <circle cx="90" cy="70" r="5" fill="#FFFACD"/>
+  <circle cx="70" cy="90" r="7" fill="#FFFACD"/>
+  <text x="75" y="80" text-anchor="middle" font-family="Arial" font-size="10" fill="#8B4513">White</text>
+</svg>

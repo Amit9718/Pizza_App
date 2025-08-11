@@ -1,0 +1,7 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pepperoni slice -->
+  <circle cx="40" cy="40" r="25" fill="#DC143C"/>
+  <circle cx="35" cy="35" r="3" fill="#8B0000"/>
+  <circle cx="45" cy="35" r="3" fill="#8B0000"/>
+  <circle cx="40" cy="45" r="3" fill="#8B0000"/>
+</svg>
